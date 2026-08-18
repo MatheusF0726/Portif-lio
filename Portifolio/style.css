@@ -1,0 +1,218 @@
+/* 1. CONFIGURAÇÕES GLOBAIS (Aplica-se a todo o site) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    scroll-behavior: smooth; /* Faz a página deslizar suavemente ao clicar num link */
+}
+
+body {
+    background-color: #0f172a; /* NOVO: Fundo azul-grafite escuro moderno */
+    color: #e2e8f0;            /* NOVO: Texto em tom claro confortável */
+    line-height: 1.6;
+}
+
+/* 2. CABEÇALHO E NAVEGAÇÃO */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #1e293b; /* NOVO: Fundo do menu ligeiramente mais claro que o body */
+    color: #fff;
+    position: fixed; /* Mantém o menu sempre no topo */
+    width: 100%;
+    top: 0;
+    z-index: 1000; /* Garante que o menu fique sempre por cima de tudo */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3); /* Sombra suave sob o menu */
+}
+
+header .logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #fff;
+}
+
+header .logo span {
+    color: #06b6d4; /* NOVO: Destaque da logo em Ciano */
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a {
+    color: #94a3b8; /* NOVO: Links começam com uma cor mais discreta */
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s; /* Efeito suave na transição de cor */
+}
+
+nav ul li a:hover {
+    color: #06b6d4; /* NOVO: Acende em Ciano ao passar o mouse */
+}
+
+/* 3. SEÇÕES GERAIS */
+section {
+    padding: 120px 20px 60px; /* Aumentado um pouco o topo por causa do menu fixo */
+    max-width: 1000px;
+    margin: 0 auto; /* Centraliza a seção na tela */
+    text-align: center;
+}
+
+/* 4. SEÇÃO INICIAL (HERO) */
+.hero {
+    height: 100vh; /* Ocupa 100% da altura da tela */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+.destaque {
+    color: #06b6d4; /* NOVO: Nome em Ciano Neon */
+}
+
+/* BOTÃO PRINCIPAL (Ex: Fale Comigo) */
+.btn {
+    display: inline-block;
+    padding: 12px 28px;
+    background-color: #06b6d4; /* NOVO: Botão preenchido em Ciano */
+    color: #0f172a;            /* Texto escuro para dar contraste com o Ciano */
+    text-decoration: none;
+    border-radius: 6px;
+    margin-top: 20px;
+    margin-right: 10px;        /* Espaço caso fique do lado do botão de currículo */
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #22d3ee; /* Ciano mais brilhante no hover */
+    transform: translateY(-2px); /* Efeito de subir de leve */
+    box-shadow: 0 4px 15px rgba(6, 182, 212, 0.4); /* Brilho no botão */
+}
+
+/* BOTÃO DO CURRÍCULO (Estilo Outline/Vazado) */
+.btn-curriculo {
+    display: inline-block;
+    padding: 12px 28px;
+    background-color: transparent; /* Fundo transparente */
+    color: #6366f1;                /* NOVO: Texto em Indigo */
+    border: 2px solid #6366f1;     /* Borda em Indigo */
+    text-decoration: none;
+    border-radius: 6px;
+    margin-top: 20px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.btn-curriculo:hover {
+    background-color: #6366f1; /* Preenche com Indigo no hover */
+    color: #fff;               /* Texto muda para branco */
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(99, 102, 241, 0.4);
+}
+
+/* 5. PROJETOS (Organizados lado a lado) */
+.grid-projetos {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 30px;
+    flex-wrap: wrap; /* Permite que os cards quebrem de linha em telas menores */
+}
+
+.projeto-card {
+    background: #1e293b; /* NOVO: Fundo do card combinando com o menu */
+    padding: 25px;
+    border-radius: 8px;
+    border: 1px solid #334155; /* Borda bem sutil para dar acabamento */
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3); /* Sombra mais realista */
+    width: 300px;
+    text-align: left;
+    transition: transform 0.3s ease;
+}
+
+.projeto-card:hover {
+    transform: scale(1.03); /* Card aumenta de tamanho de leve ao passar o mouse */
+}
+
+.projeto-card h3 {
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.projeto-card p {
+    color: #94a3b8; /* Texto interno do card um pouco mais suave */
+}
+
+.btn-projeto {
+    display: inline-block;
+    margin-top: 15px;
+    color: #06b6d4; /* NOVO: Link do projeto em Ciano */
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.2s;
+}
+
+.btn-projeto:hover {
+    color: #22d3ee;
+    text-decoration: underline; /* Sublinha ao passar o mouse */
+}
+
+/* 6. RODAPÉ */
+footer {
+    background-color: #1e293b; /* NOVO: Rodapé combinando com o menu */
+    color: #94a3b8;
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 50px;
+    border-top: 1px solid #334155;
+}
+
+footer h2 {
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+footer a {
+    color: #06b6d4; /* NOVO: Links do rodapé em Ciano */
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* --- DOCUMENTAÇÃO DO ALINHAMENTO DOS ÍCONES --- */
+
+/* Alinha o contêiner dos links sociais usando Flexbox */
+footer .social-links {
+    display: flex;
+    justify-content: center; /* Centraliza horizontalmente o bloco na tela */
+    align-items: center;     /* Alinha verticalmente os ícones e textos na mesma linha */
+    gap: 12px;               /* Define um espaçamento igual e elegante entre cada elemento */
+    margin: 20px 0;          /* Adiciona uma margem acima e abaixo para não grudar nos outros textos */
+}
+
+/* Garante que as imagens não herdem comportamentos que desalitem o texto */
+footer .social-links img {
+    display: block; 
+}
+
+/* Estilização opcional para a barra divisória "|" ficar com uma cor sutil */
+footer .social-links .divisor {
+    color: #555;             /* Cor cinza escura para a barra vertical */
+    font-weight: normal;
+    margin: 0 5px;           /* Pequeno espaçamento extra nas laterais da barra */
+}
